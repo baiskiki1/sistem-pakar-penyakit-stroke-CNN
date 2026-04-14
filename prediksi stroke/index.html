@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JanganSroke.COM | Mobile Ready</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              medical: { 500: "#ef4444", 600: "#e11d48", 700: "#be123c" },
+              dark: { 800: "#1e293b", 900: "#0f172a", 950: "#020617" },
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      input[type="range"] {
+        accent-color: #e11d48;
+      }
+      .glass {
+        background: rgba(15, 23, 42, 0.9);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      }
+      section {
+        scroll-margin-top: 70px;
+      }
+      /* Animasi halu */
+      .fade-in {
+        animation: fadeIn 0.8s ease-in-out;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-dark-950 text-slate-300 antialiased font-sans overflow-x-hidden">
+    <nav class="fixed top-0 w-full z-50 glass">
+      <div class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center">
+        <div class="flex items-center gap-2">
+          <div class="p-2 bg-medical-600 rounded-lg shadow-lg">
+            <i class="fas fa-brain text-white text-base"></i>
+          </div>
+          <span class="text-lg font-black text-white uppercase tracking-tighter italic">Jangan Stroke<span class="text-medical-600">.COM</span></span>
+        </div>
+        <div class="hidden md:flex items-center gap-6 text-[10px] font-bold uppercase tracking-widest">
+          <a href="#home" class="hover:text-medical-500 transition">Beranda</a>
+          <a href="#symptoms" class="hover:text-medical-500 transition">Gejala</a>
+          <a href="#emergency" class="hover:text-medical-500 transition">Penanganan</a>
+          <a href="#classification" class="bg-medical-600 text-white px-5 py-2 rounded-full shadow-lg">Klasifikasi</a>
+        </div>
+        <div class="md:hidden flex items-center gap-3">
+          <a href="#classification" class="text-medical-600 text-lg"><i class="fas fa-microscope"></i></a>
+        </div>
+      </div>
+    </nav>
+
+    <section id="home" class="min-h-screen flex items-center px-5 pt-24 pb-12">
+      <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-10 items-center">
+        <div class="order-first lg:order-last fade-in">
+          <div class="relative group">
+            <div class="absolute -inset-1 bg-medical-600 rounded-[30px] md:rounded-[40px] blur opacity-20 group-hover:opacity-40 transition duration-1000"></div>
+            <img
+              src="https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&q=80&w=800"
+              class="relative rounded-[30px] md:rounded-[40px] border border-slate-800 shadow-2xl w-full h-64 md:h-auto object-cover"
+              alt="AI Brain Visual"
+            />
+          </div>
+        </div>
+        <div class="space-y-6 text-center lg:text-left fade-in">
+          <h1 class="text-4xl md:text-6xl lg:text-8xl font-black text-white leading-none uppercase tracking-tighter">Waktu Adalah <br /><span class="text-medical-600 italic">Nyawa.</span></h1>
+          <p class="text-slate-400 text-sm md:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0">Sistem pakar berbasis **Deep Learning CNN** untuk memprediksi risiko stroke dan memberikan panduan penanganan medis darurat secara instan.</p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
+            <a href="#classification" class="bg-medical-600 text-white px-8 py-4 rounded-2xl font-bold uppercase text-xs shadow-xl hover:bg-medical-700 transition">Mulai Analisis AI</a>
+            <a href="#symptoms" class="border border-slate-700 text-white px-8 py-4 rounded-2xl font-bold uppercase text-xs hover:bg-slate-800 transition">Panduan Gejala</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="symptoms" class="py-20 bg-dark-900 px-5">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-black text-white uppercase tracking-tighter">Kenali Gejala <span class="text-medical-600">SeGeRa</span></h2>
+          <div class="h-1 w-16 bg-medical-600 mx-auto mt-4"></div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
+          <div class="p-6 bg-dark-950 rounded-2xl border border-slate-800 text-center">
+            <i class="fas fa-face-meh text-2xl text-medical-600 mb-4"></i>
+            <h4 class="text-white font-bold text-[10px] md:text-xs uppercase">Senyum Miring</h4>
+          </div>
+          <div class="p-6 bg-dark-950 rounded-2xl border border-slate-800 text-center">
+            <i class="fas fa-hand-dots text-2xl text-medical-600 mb-4"></i>
+            <h4 class="text-white font-bold text-[10px] md:text-xs uppercase">Gerak Lemah</h4>
+          </div>
+          <div class="p-6 bg-dark-950 rounded-2xl border border-slate-800 text-center">
+            <i class="fas fa-comment-dots text-2xl text-medical-600 mb-4"></i>
+            <h4 class="text-white font-bold text-[10px] md:text-xs uppercase">Bicara Pelo</h4>
+          </div>
+          <div class="p-6 bg-dark-950 rounded-2xl border border-slate-800 text-center">
+            <i class="fas fa-user-injured text-2xl text-medical-600 mb-4"></i>
+            <h4 class="text-white font-bold text-[10px] md:text-xs uppercase">Kebas / Baal</h4>
+          </div>
+          <div class="p-6 bg-dark-950 rounded-2xl border border-slate-800 text-center">
+            <i class="fas fa-eye-low-vision text-2xl text-medical-600 mb-4"></i>
+            <h4 class="text-white font-bold text-[10px] md:text-xs uppercase">Rabun Mendadak</h4>
+          </div>
+          <div class="p-6 bg-dark-950 rounded-2xl border border-slate-800 text-center">
+            <i class="fas fa-head-side-virus text-2xl text-medical-600 mb-4"></i>
+            <h4 class="text-white font-bold text-[10px] md:text-xs uppercase">Sakit Kepala</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="emergency" class="py-20 px-5 border-y border-slate-900">
+      <div class="max-w-4xl mx-auto space-y-12">
+        <h2 class="text-3xl md:text-4xl font-black text-white uppercase tracking-tighter text-center italic">Langkah <span class="text-medical-600">Darurat</span></h2>
+
+        <div class="space-y-6">
+          <div class="flex gap-5 p-6 bg-dark-900 rounded-3xl border border-slate-800">
+            <div class="w-12 h-12 bg-medical-600 rounded-full flex-shrink-0 flex items-center justify-center font-black text-white">1</div>
+            <div>
+              <h5 class="text-white font-bold uppercase text-sm mb-1">Telepon Ambulans (112)</h5>
+              <p class="text-xs text-slate-500">Sebutkan gejala yang dialami dan waktu mulai terjadinya gejala.</p>
+            </div>
+          </div>
+          <div class="flex gap-5 p-6 bg-dark-900 rounded-3xl border border-slate-800">
+            <div class="w-12 h-12 bg-medical-600 rounded-full flex-shrink-0 flex items-center justify-center font-black text-white">2</div>
+            <div>
+              <h5 class="text-white font-bold uppercase text-sm mb-1">Posisi Berbaring Nyaman</h5>
+              <p class="text-xs text-slate-500">Baringkan pasien dengan kepala ditinggikan 30 derajat menggunakan bantal.</p>
+            </div>
+          </div>
+          <div class="flex gap-5 p-6 bg-red-950/20 rounded-3xl border border-red-900/30">
+            <div class="w-12 h-12 bg-red-600 rounded-full flex-shrink-0 flex items-center justify-center font-black text-white"><i class="fas fa-ban"></i></div>
+            <div>
+              <h5 class="text-red-500 font-bold uppercase text-sm mb-1">Dilarang Makan & Minum</h5>
+              <p class="text-xs text-red-400/70">Jangan berikan apapun lewat mulut karena berisiko menyumbat jalan napas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="classification" class="px-4 py-20">
+      <div class="max-w-7xl mx-auto w-full">
+        <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+          <div class="lg:col-span-4 bg-dark-900 p-6 md:p-10 rounded-[30px] border border-slate-800 order-2 lg:order-1">
+            <h3 class="text-white font-black text-sm mb-8 uppercase tracking-widest flex items-center gap-2"><span class="w-1 h-5 bg-medical-600"></span> Input Pasien</h3>
+            <form id="predictionForm" class="space-y-6 text-[10px] font-bold uppercase text-slate-500 tracking-wider">
+              <div class="grid grid-cols-2 gap-4">
+                <div>
+                  <label class="block mb-2">Gender</label
+                  ><select name="gender" class="w-full bg-dark-950 border border-slate-700 rounded-xl p-3 text-white focus:border-medical-600 outline-none">
+                    <option>Male</option>
+                    <option>Female</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block mb-2">Menikah</label
+                  ><select name="ever_married" class="w-full bg-dark-950 border border-slate-700 rounded-xl p-3 text-white outline-none">
+                    <option>Yes</option>
+                    <option>No</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2"><span>Usia</span><span id="ageVal" class="text-medical-600 text-sm">40</span></div>
+                <input type="range" name="age" min="1" max="100" value="40" class="w-full" oninput="document.getElementById('ageVal').innerText = this.value" />
+              </div>
+              <div class="grid grid-cols-2 gap-4 text-medical-600">
+                <div>
+                  <label class="block mb-2 text-slate-500">Hipertensi</label
+                  ><select name="hypertension" class="w-full bg-dark-950 border border-slate-700 rounded-xl p-3 text-white outline-none">
+                    <option value="1">Yes</option>
+                    <option value="0">No</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block mb-2 text-slate-500">Jantung</label
+                  ><select name="heart_disease" class="w-full bg-dark-950 border border-slate-700 rounded-xl p-3 text-white outline-none">
+                    <option value="1">Yes</option>
+                    <option value="0">No</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between mb-2"><span>Gula Darah</span><span id="gluVal" class="text-medical-600 text-sm">100</span></div>
+                <input type="range" name="avg_glucose_level" min="50" max="300" value="100" class="w-full" oninput="document.getElementById('gluVal').innerText = this.value" />
+              </div>
+              <div>
+                <div class="flex justify-between mb-2"><span>BMI</span><span id="bmiVal" class="text-medical-600 text-sm">25.0</span></div>
+                <input type="range" name="bmi" min="10" max="60" step="0.1" value="25" class="w-full" oninput="document.getElementById('bmiVal').innerText = this.value" />
+              </div>
+              <input type="hidden" name="work_type" value="Private" /><input type="hidden" name="residence_type" value="Urban" /><input type="hidden" name="smoking_status" value="smokes" />
+
+              <button type="button" onclick="handlePredict()" class="w-full bg-medical-600 text-white py-5 rounded-2xl font-black uppercase text-xs tracking-widest shadow-2xl hover:scale-105 transition">Jalankan Analisis</button>
+            </form>
+          </div>
+
+          <div class="lg:col-span-8 bg-dark-900 rounded-[30px] border border-slate-800 flex items-center justify-center p-8 text-center order-1 lg:order-2 min-h-[400px]">
+            <div id="loading" class="hidden flex flex-col items-center">
+              <div class="w-16 h-16 border-8 border-medical-600 border-t-transparent rounded-full animate-spin"></div>
+              <p class="mt-8 font-black text-white text-xs uppercase animate-pulse">Menganalisis Model h5...</p>
+            </div>
+
+            <div id="welcomeView" class="max-w-md">
+              <i class="fas fa-stethoscope text-6xl text-slate-800 mb-8"></i>
+              <h3 class="text-2xl font-black text-white uppercase mb-4 tracking-tighter italic">Laporan <span class="text-medical-600">AI</span></h3>
+              <p class="text-slate-500 text-[10px] font-bold uppercase tracking-widest leading-loose">Hasil klasifikasi risiko akan muncul di sini.</p>
+            </div>
+
+            <div id="resultView" class="hidden w-full max-w-xl animate-fade-in px-4">
+              <div id="resIndicator" class="w-32 h-32 md:w-48 md:h-48 rounded-full flex items-center justify-center mx-auto mb-10 text-6xl md:text-8xl shadow-2xl transition-all duration-1000">
+                <i id="resIcon"></i>
+              </div>
+              <h2 id="resTitle" class="text-4xl md:text-7xl font-black mb-6 uppercase tracking-tighter italic"></h2>
+              <p id="resConf" class="text-slate-400 font-bold tracking-[0.3em] text-base md:text-2xl mb-12"></p>
+              <div id="resAdvice" class="p-6 bg-dark-950 rounded-2xl border border-slate-800 text-[10px] md:text-xs text-left mb-8 leading-relaxed"></div>
+              <button onclick="location.reload()" class="text-slate-600 hover:text-white transition text-[10px] font-black uppercase border-b-2 border-slate-800 pb-2">Reset Analisis</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-12 bg-dark-950 border-t border-slate-900 text-center px-5">
+      <p class="text-slate-700 text-[9px] font-black uppercase tracking-[0.5em] italic">&copy; 2026 <JanganStroke class="COM"></JanganStroke> | Muhammad Bais Al Hakiki</p>
+    </footer>
+
+    <script>
+      async function handlePredict() {
+        // 1. Ambil elemen UI untuk kontrol tampilan
+        const welcomeView = document.getElementById("welcomeView");
+        const loading = document.getElementById("loading");
+        const resultView = document.getElementById("resultView");
+
+        welcomeView.classList.add("hidden");
+        loading.classList.remove("hidden");
+        resultView.classList.add("hidden");
+
+        try {
+          // 2. KUMPULKAN DATA DARI FORM (Ini yang tadi kurang)
+          const form = document.getElementById("predictionForm");
+          const formData = new FormData(form);
+          const data = Object.fromEntries(formData.entries());
+
+          // Konversi tipe data agar sesuai dengan pydantic di FastAPI
+          data.age = parseFloat(data.age);
+          data.hypertension = parseInt(data.hypertension);
+          data.heart_disease = parseInt(data.heart_disease);
+          data.avg_glucose_level = parseFloat(data.avg_glucose_level);
+          data.bmi = parseFloat(data.bmi);
+
+          const API_URL = "https://muhammadalhakiki-jangan-stroke-api.hf.space/predict";
+
+          // 3. Eksekusi Fetch
+          const response = await fetch(API_URL, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(data),
+          });
+
+          if (!response.ok) throw new Error("Server Response Error");
+
+          const res = await response.json();
+
+          // 4. Update UI dengan hasil
+          loading.classList.add("hidden");
+          resultView.classList.remove("hidden");
+
+          const isStroke = res.prediction === "Stroke";
+          const indicator = document.getElementById("resIndicator");
+          const title = document.getElementById("resTitle");
+          const advice = document.getElementById("resAdvice");
+
+          if (isStroke) {
+            indicator.className = "w-32 h-32 md:w-48 md:h-48 rounded-full flex items-center justify-center mx-auto mb-10 bg-medical-600 text-white shadow-[0_0_50px_rgba(225,29,72,0.5)] animate-pulse";
+            document.getElementById("resIcon").className = "fas fa-biohazard";
+            title.innerText = "Risiko Tinggi";
+            title.className = "text-4xl md:text-7xl font-black text-medical-600 uppercase tracking-tighter italic";
+            advice.innerHTML =
+              "<strong class='text-medical-600 block mb-1 uppercase tracking-widest'>Bahaya:</strong> Hasil deteksi menunjukkan kecenderungan risiko stroke. SEGERA konsultasikan hasil ini ke Dokter Spesialis Syaraf dan kontrol tekanan darah Anda.";
+          } else {
+            indicator.className = "w-32 h-32 md:w-48 md:h-48 rounded-full flex items-center justify-center mx-auto mb-10 bg-emerald-600 text-white shadow-[0_0_50px_rgba(16,185,129,0.5)]";
+            document.getElementById("resIcon").className = "fas fa-shield-heart";
+            title.innerText = "Risiko Rendah";
+            title.className = "text-4xl md:text-7xl font-black text-emerald-500 uppercase tracking-tighter italic";
+            advice.innerHTML =
+              "<strong class='text-emerald-500 block mb-1 uppercase tracking-widest'>Normal:</strong> Parameter klinis Anda saat ini dalam rentang stabil. Tetap jaga gaya hidup sehat, hindari rokok, dan lakukan olahraga rutin.";
+          }
+          document.getElementById("resConf").innerText = `Confidence: ${res.confidence}`;
+        } catch (err) {
+          console.error(err);
+          alert("Server sedang bersiap (Sleep Mode) atau ada kesalahan data. Tunggu 30 detik lalu coba lagi.");
+          loading.classList.add("hidden");
+          welcomeView.classList.remove("hidden");
+        }
+      }
+    </script>
+  </body>
+</html>
